@@ -1,0 +1,24 @@
+{
+  "model_name": "Lightweight U-Net",
+  "input_shape": "256x256x6",
+  "image_size": 256,
+  "epochs": 10,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "Binary Crossentropy + Dice Loss",
+  "training_date": "2026-12-10 23:44:05",
+  "dataset": "dataset",
+  "training_metrics": {
+    "accuracy": 0.9394844174385071,
+    "dice_metric": 0.46458086371421814,
+    "iou_metric": 0.37397047877311707,
+    "loss": 0.4077952206134796
+  },
+  "validation_metrics": {
+    "val_accuracy": 0.9575192332267761,
+    "val_dice_metric": 0.5612450838088989,
+    "val_iou_metric": 0.4728471040725708,
+    "val_loss": 0.39600124955177307
+  }
+}

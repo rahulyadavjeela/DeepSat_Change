@@ -20,3 +20,6 @@ DeepSat-Change (3).zip
 
 *backup*.py
 *_before_layout_fix.py
+dataset/
+models/smoke_backup/
+models/latest_model.keras

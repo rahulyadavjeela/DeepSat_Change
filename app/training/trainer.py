@@ -36,7 +36,11 @@ class Trainer:
             val_ids = train_ids[: max(1, len(train_ids) // 5)]
 
         train_ds = build_dataset(train_ids, dataset_manager, "train", image_size, batch_size, augment=True)
-        val_split = "validation" if dataset_manager.matching_pairs("validation") else "test"
+        val_split = (
+            "validation"
+            if dataset_manager.matching_pairs("validation")
+            else ("test" if dataset_manager.matching_pairs("test") else "train")
+        )
         val_ds = build_dataset(val_ids, dataset_manager, val_split, image_size, batch_size, augment=False, shuffle=False)
 
         model_manager.build_new(image_size=image_size)

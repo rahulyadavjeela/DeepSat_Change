@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "total_pixels": 65536,
+    "changed_pixels": 6119,
+    "change_percent": 9.34,
+    "severity": "LOW",
+    "confidence": 0.8286187648773193
+  },
+  "metrics": [
+    {
+      "region_id": 1,
+      "area": 4237,
+      "width": 122,
+      "height": 70,
+      "bbox": [
+        44,
+        35,
+        122,
+        70
+      ],
+      "centroid": [
+        100.7,
+        64.0
+      ],
+      "relative_area": 6.465
+    },
+    {
+      "region_id": 2,
+      "area": 1628,
+      "width": 66,
+      "height": 45,
+      "bbox": [
+        26,
+        211,
+        66,
+        45
+      ],
+      "centroid": [
+        58.7,
+        237.7
+      ],
+      "relative_area": 2.484
+    },
+    {
+      "region_id": 3,
+      "area": 254,
+      "width": 20,
+      "height": 23,
+      "bbox": [
+        33,
+        111,
+        20,
+        23
+      ],
+      "centroid": [
+        40.7,
+        124.3
+      ],
+      "relative_area": 0.388
+    }
+  ],
+  "regions": {
+    "accuracy": 0.8703460693359242,
+    "precision": 0.27324726262456717,
+    "recall": 0.29220552254451376,
+    "f1_score": 0.28240857985690315,
+    "iou": 0.16442128036186798,
+    "dice": 0.28240858035636496
+  }
+}
